@@ -1,5 +1,9 @@
 package Lab5ex3;
 
+//Şefik Oğuzhan Cantürk
+//240446032
+//16.11.2026
+
 import java.util.Scanner;
 
 public class PalindromeDemo {

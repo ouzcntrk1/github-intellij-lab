@@ -1,5 +1,9 @@
 package Lab4;
 
+//Şefik Oğuzhan Cantürk
+//240446032
+//26.10.2026
+
 public class BalancedBrackets {
 
     public static boolean isBalanced(String s) {
